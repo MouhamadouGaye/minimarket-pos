@@ -7,6 +7,7 @@
 // - .await : attend le résultat de cette opération asynchrone.
 
 use sqlx::PgPool;
+
 use sqlx::postgres::PgPoolOptions;
 
 use crate::config::AppConfig;

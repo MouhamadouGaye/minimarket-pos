@@ -3,3 +3,11 @@ cargo add tokio --features full
 cargo add sqlx --features runtime-tokio-rustls,postgres,migrate
 
 cargo add dotenvy
+
+brew services start postgresql@16
+brew services list
+
+cargo add anyhow
+cargo add tracing
+cargo add tracing-subscriber --features env-filter
+cargo add sqlx --features runtime-tokio,tls-rustls-ring-webpki,postgres,migrate
