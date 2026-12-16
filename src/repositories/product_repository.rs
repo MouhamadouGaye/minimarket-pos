@@ -116,7 +116,7 @@ pub async fn create(
 pub async fn update(
     pool: &PgPool,
     id: i32,
-    name: &str,
+    name: String,
     category_id: i32,
     price: f64,
     stock: i32,

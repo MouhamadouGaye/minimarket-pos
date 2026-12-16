@@ -114,7 +114,7 @@ pub async fn create_product(
 pub async fn update_product(
     pool: &PgPool,
     id: i32,
-    name: &str,
+    name: String,
     category_id: i32,
     price: f64,
     stock: i32,
