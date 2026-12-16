@@ -1,0 +1,5 @@
+cargo add tokio --features full
+
+cargo add sqlx --features runtime-tokio-rustls,postgres,migrate
+
+cargo add dotenvy
